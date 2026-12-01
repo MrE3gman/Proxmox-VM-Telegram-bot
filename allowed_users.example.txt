@@ -1,0 +1,11 @@
+# ==========================================
+# Lista de usuarios autorizados de Telegram (PLANTILLA)
+# ==========================================
+# Copia este archivo como "allowed_users.txt" y añade los IDs reales.
+# Escribe un ID numérico de Telegram por línea.
+# Puedes añadir comentarios usando '#'.
+# Los cambios en allowed_users.txt se aplican automáticamente sin reiniciar el bot.
+# NUNCA subas "allowed_users.txt" a un repositorio público.
+
+# 123456789   # Usuario Admin
+# 987654321   # Otro usuario

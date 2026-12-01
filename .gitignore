@@ -1,0 +1,23 @@
+# Archivos de secretos y datos privados (NO SUBIR A GITHUB)
+.env
+.env.*
+!.env.example
+allowed_users.txt
+*.secret
+secrets.*
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Configuración local de editores y sistema
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
